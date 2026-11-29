@@ -76,6 +76,7 @@ background:radial-gradient(85% 60% at 80% 8%,color-mix(in srgb,var(--a) 50%,tran
 .pane{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:48px 70px 24px 26px;overflow-y:hidden;display:flex;flex-direction:column}
 .pane.tall{overflow-y:auto;overscroll-behavior-y:auto}
 .pane>.in{margin:auto 0}
+.pane+.pane>.in{margin:0 0 auto;padding-top:clamp(80px,14vh,150px)}
 .hint{position:absolute;top:calc(var(--hh,90px) + 12px);left:26px;font-size:13px;letter-spacing:.2em;color:var(--mute);z-index:2}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 .tag{font-weight:900;font-size:13px;padding:4px 12px;border-radius:6px;background:var(--a);color:#0b0a0e;letter-spacing:.08em}
